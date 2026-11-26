@@ -4,7 +4,6 @@
 * **Playbook ID:** `PB-03`
 * **Version:** `v1.0`
 * **Author:** Group 3 — Blind Exercise & Infrastructure Test Lead
-* **Peer Reviewer:** [Teammate Name] (via GitHub PR)
 * **Framework Alignment:** NIST SP 800-61 Rev. 2
 * **Event Taxonomy ID & Named Event:**
   * `EVT-01` — Interface State Flap
